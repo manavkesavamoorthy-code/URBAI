@@ -1,0 +1,71 @@
+
+@import "tailwindcss";
+
+/* URBAI Global Theme */
+
+:root {
+  --urbai-white: #ffffff;
+  --urbai-emerald: #168653;
+  --urbai-forest: #183b35;
+  --urbai-mint: #f0f7f3;
+  --urbai-background: #f8fafc;
+  --urbai-text: #183b35;
+  --urbai-muted: #64748b;
+  --urbai-border: #dce8e0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--urbai-background);
+  color: var(--urbai-text);
+}
+
+/* Reusable URBAI styles */
+
+.urbai-card {
+  background: var(--urbai-white);
+  border: 1px solid var(--urbai-border);
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(24, 59, 53, 0.05);
+}
+
+.urbai-primary-button {
+  background: var(--urbai-emerald);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.urbai-primary-button:hover {
+  background: var(--urbai-forest);
+}
+
+.urbai-heading {
+  color: var(--urbai-forest);
+  font-weight: 700;
+}
+
+.urbai-muted {
+  color: var(--urbai-muted);
+}
+
+.urbai-sidebar {
+  background: var(--urbai-forest);
+  color: white;
+}
+
+.urbai-section {
+  background: var(--urbai-mint);
+  border-radius: 12px;
+}
