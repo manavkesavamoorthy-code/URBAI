@@ -1,8 +1,9 @@
-# Env / secrets
+# Environment files and secrets
 .env
 .env.*
 !.env.example
 frontend/.env.local
+backend/.env
 
 # Node / Next.js
 node_modules/
@@ -15,7 +16,7 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-backend/.env
+
 # URBAI database
 *.db
 *.sqlite
@@ -28,3 +29,4 @@ backend/.env
 
 # Backend backups
 backend_backup_*/
+backend/main_backup.py
